@@ -1,4 +1,3 @@
-*.csv
 *.zip
 
 # Byte-compiled / optimized / DLL files
@@ -15,6 +14,7 @@ build/
 develop-eggs/
 dist/
 downloads/
+data/
 eggs/
 .eggs/
 lib/
