@@ -16,10 +16,6 @@ The hypothesis is that running backs have earlier falloff ages than wide receive
 
 - [analysis.ipynb](analysis.ipynb) contains a short EDA subset, the falloff calculation, permutation test, bootstrap intervals, figures, and interpretation.
 - [eda.ipynb](eda.ipynb) contains the original exploratory analysis.
-- [results/falloff_ages.csv](results/falloff_ages.csv) contains the player-position falloff sample.
-- [results/permutation_test_summary.csv](results/permutation_test_summary.csv) contains the permutation-test result.
-- [results/bootstrap_median_intervals.csv](results/bootstrap_median_intervals.csv) contains position median bootstrap intervals.
-- [results/bootstrap_median_difference.csv](results/bootstrap_median_difference.csv) contains the RB-minus-WR median difference interval.
 
 ## Data
 
